@@ -19,11 +19,11 @@ _Description:_ The user shall be able to create a new account on the website by 
 * **Diet Information**  
 _Description:_ This page shall allow a new user to view information about the diets offered by the site and choose the one they would like by selecting them with a button. Selecting a diet will automatically filter the site’s recipes based on the selected preference. Users shall be able to return to this page at any time to change their diet preference.  
 * **Meal Planning Page**  
-_Description:_ 
+_Description:_ User selected recipes will be available here. Recipes added will be sorted into different days and displayed as a calendar view. Calorie/macro averages for each day shall be calculated. Recipes for each day are visible by name/image but must be clicked on to view the full recipe. A shopping list of ingredients for the entire week of recipes shall be generated (maybe?), API call.  
 * **Recipe Search Page**  
-_Description:_ The search page  
+_Description:_ The search page calls the API and returns recipe image, name, and calories. Users shall be able to search recipes by entering keywords and filter results by selecting or deselecting predefined filter options. Users shall add recipes to their meal plan with a quick add button that does not require them to visit the recipe's main page. Recipes shown in search shall conform to the user selected diet plan.   
 * **Individual Recipe Page**  
-_Description:_  
+_Description:_ The API will be called to return image, recipe name, calories/macros/nutrients, ingredients list, and recipe directions. Users can add the recipe to their meal plan.  
 * **Member Dashboard**  
 _Description:_ The member dashboard shall only be visible to logged-in users and displays widgets of that user’s data. The user can navigate to other pages from these widgets by clicking on them.
 
