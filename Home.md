@@ -114,7 +114,7 @@ _Description:_ The member dashboard shall only be visible to logged-in users and
 **NFR3** --- _ID_: Screen Scaling
 * Description: The app should scale appropriately depending on what device the user is using to access it. This includes mobile browsers such as iPhone's Safari browser, or various Android browsers.
 
-## 3.5 Security Requirements
+### 3.5 Security Requirements
 
 ## 4 Project Timeline
 
