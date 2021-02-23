@@ -19,7 +19,7 @@ The software, using API.NET Core 5.0, utilizes a MVC (Model View Controller) app
 
 ### 2.1.1 User
 
-The user registers a username, password, and email address to access the web-based application. Recipes are accessed via the Spoonacular Remote API.
+The user registers a username, password, and email address with the database to access the web-based application. Recipes are accessed via the Spoonacular Remote API.
 
 ### 2.1.2 Spoonacular Remote API
 
