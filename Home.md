@@ -103,7 +103,7 @@ _Description:_ The API will be called to return image, recipe name, calories/mac
 * **Member Dashboard**  
 _Description:_ The member dashboard shall only be visible to logged-in users and displays widgets of that user’s data. The user can navigate to other pages from these widgets by clicking on them.
 
-## 3.4 Non-Functional Requirements
+### 3.4 Non-Functional Requirements
 
 **NFR1** --- _ID_: Performance
 * Description: Requesting data from the API or the SQL database shouldn't take more than a few seconds to populate a page with data, such as recipe lists or personally tracked nutrition data.
