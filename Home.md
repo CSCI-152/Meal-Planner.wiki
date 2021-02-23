@@ -1,5 +1,5 @@
 # Health Buff Meal Planning Website - CSCI 152 Spring 2021  
-## Introduction
+## 1 Introduction
 ### 1.1 Purpose  
 Health Buff is a meal planning website developed with ASP.NET that will help users build and maintain healthy habits. The website has a collection of diets that the user can choose from. This will cater recipe suggestions and search features to the user’s selected diet preferences. Users can create meal plans based on these suggested recipes and track nutrient intake using charts, graphs, and data totaled from consumed meals.
 ### 1.2 Definitions  
@@ -9,7 +9,7 @@ Health Buff is a meal planning website developed with ASP.NET that will help use
 * Body Mass Index (BMI) - Used as an indicator of body fat
 * Diet - premade groupings of suggested meals that follow a specific health related goal (weight loss, muscle gain, life longevity, etc.)    
 
-## Description
+## 2 Description
 
 ### 2.1 Application Components
 
@@ -29,7 +29,7 @@ This API allows the web app to remotely pull recipes belonging to various diet p
 
 The Database uses SQL to track personal user information, personalized nutrition intake information, premade diet plans and their associated meals and suggested meal planning, and custom recipes.
 
-## Requirements  
+## 3 Requirements  
 ### 3.1 UI Requirements Overview
 * Registration
 * Login
@@ -116,11 +116,11 @@ _Description:_ The member dashboard shall only be visible to logged-in users and
 
 ## 3.5 Security Requirements
 
-## 4. Project Timeline
+## 4 Project Timeline
 
 ![Timeline](https://i.imgur.com/wO47Wnd.png)
 
-## 5. Diagrams
+## 5 Diagrams
 
 ### 5.1 Use Case
 
