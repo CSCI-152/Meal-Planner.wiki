@@ -1,19 +1,65 @@
 # Health Buff Meal Planning Website - CSCI 152 Spring 2021  
 ## Introduction
 ### 1.1 Purpose  
-Health Buff is a meal planning website developed with ASP.NET that will help users build and maintain healthy habits. The website has a collection of diets that the user can choose from. This will cater recipe suggestions and search features to the user’s selected diet preferences. Users can create meal plans based on these suggested recipes.
+Health Buff is a meal planning website developed with ASP.NET that will help users build and maintain healthy habits. The website has a collection of diets that the user can choose from. This will cater recipe suggestions and search features to the user’s selected diet preferences. Users can create meal plans based on these suggested recipes and track nutrient intake using charts, graphs, and data totaled from consumed meals.
 ### 1.2 Definitions  
-* User - A person who can create account and use the website features  
+* User - A person who can create an account and use the website features  
 * Macros - Macronutrients: 3 categories of calories - carbohydrates, protein, and fats  
 * Basal Metabolic Rate (BMR) - estimation of a user’s caloric needs  
-* Body Mass Index (BMI) - Used as an indicator of body fat   
+* Body Mass Index (BMI) - Used as an indicator of body fat
+* Diet - premade groupings of suggested meals that follow a specific health related goal (weight loss, muscle gain, longevity, etc.)    
+
+## Description
+
+### 2.1 Application Components
+
+The software, using API.NET Core 5.0, utilizes a MVC (Model View Controller) approach to allow the User to interface with the software itself, the remote API, and the Database running MS SQL.
+
+![Architecture Diagram](https://i.imgur.com/EPl4NLs.png)
+
+### 2.1.1 User
+
+The user registers a username, password, and email address to access the web-based application. Recipes are accessed via the Spoonacular Remote API.
+
+### 2.1.2 Spoonacular Remote API
+
+This API allows the web app to remotely pull recipes belonging to various diet plans, including an assortment of nutrition values and terminology.
+
+### 2.1.3 Database
+
+The Database uses SQL to track personal user information, personalized nutrition intake information, premade diet plans and their associated meals and suggested meal planning, and custom recipes.
 
 ## Requirements  
-### 2.1 UI Requirements  
-* Registration/Login  
-* Navigation Bar  
+### 3.1 UI Requirements Overview
+* Registration
+* Login
+* User preferences
+* Dashboard including Navigation Bar
+* Personal nutrition tracker
+* Search bar
+* Diet selection
+* View selected diet
+
+### 3.2 UI Elements
+
+**Login Screen** --- _ID_: Login
+> * Function: Allows the user to login to the app. 
+> * Dependencies: None
+
+**Registration Screen** --- _ID_: Register
+>> * Function: Allows the user to register an account to use the app. 
+>> * Dependencies: Login
+
+**Dashboard --- _ID_: Dashboard
+>> * Function: An overview of information and navigational links the user can use as a hub for their meal planning.
+>> * Dependencies: Login
+
+**User Preferences** --- _ID_: Preferences
+>>> * Function: Allows the user modify their account details (name, email, password, etc.) 
+>>> * Dependencies: Dashboard
+
 The navigation bar shall be visible across all pages of the website 
-### 2.2 Functional Requirements  
+### 3.2 Functional Requirements  
 * **User Registration**  
 _Description:_ The user shall be able to create a new account on the website by entering a username and password of their choosing. The user shall also complete an assessment during the registration that will get information from them: height, weight, age, sex, activity level. This information shall be used to calculate the user’s BMR.  
 * **Diet Information**  
@@ -30,5 +76,3 @@ _Description:_ The member dashboard shall only be visible to logged-in users and
 ![UML](https://i.imgur.com/tZA6SYU.png)
 
 ![WireFrame](https://i.imgur.com/QnoChEu.png)
-
-![Architecture Diagram](https://i.imgur.com/EPl4NLs.png)
