@@ -118,7 +118,7 @@ _Description:_ The member dashboard shall only be visible to logged-in users and
 
 ## 4. Project Timeline
 
-![Timeline](https://imgur.com/wO47Wnd)
+![Timeline](https://i.imgur.com/wO47Wnd.png)
 
 ## 5. Diagrams
 
@@ -130,6 +130,6 @@ _Description:_ The member dashboard shall only be visible to logged-in users and
 
 ![WireFrame](https://i.imgur.com/QnoChEu.png)
 
-![WireFrame](https://imgur.com/GA5dEJo)
+![WireFrame2](https://i.imgur.com/GA5dEJo.png)
 
-![WireFrame](https://imgur.com/xKa4Vc3)
+![WireFrame3](https://i.imgur.com/xKa4Vc3.png)
