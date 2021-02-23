@@ -34,11 +34,13 @@ The Database uses SQL to track personal user information, personalized nutrition
 * Registration
 * Login
 * User preferences
-* Dashboard including Navigation Bar
+* Dashboard
+* Navigation Bar (visible across all pages of the website)
 * Personal nutrition tracker
 * Search bar
 * Diet selection
-* View selected diet
+* View current diet (diet/meal planning)
+* View Nutrition Definitions
 
 ### 3.2 UI Elements
 
@@ -54,11 +56,38 @@ The Database uses SQL to track personal user information, personalized nutrition
 >> * Function: An overview of information and navigational links the user can use as a hub for their meal planning.
 >> * Dependencies: Login
 
+**Navigation Bar --- _ID_: Navigation
+>> * Function: A persistent area of the interface that allows the user to traverse various pages and areas of the app. Also includes the Logout feature.
+>> * Dependencies: Login
+
 **User Preferences** --- _ID_: Preferences
 >>> * Function: Allows the user modify their account details (name, email, password, etc.) 
 >>> * Dependencies: Dashboard
 
-The navigation bar shall be visible across all pages of the website 
+**Nutrition Tracker** --- _ID_: Tracker
+>>> * Function: Lets the user see their accumulated totals of various nutrition elements, such as fat, carbs, etc. Also displays this information in different methods such as graphs, pie charts, percentage of daily goals, etc.
+>>> * Dependencies: Dashboard
+
+**Search Bar** --- _ID_: Search
+>>> * Function: A search bar the user can type terms into to look up recipes, definitions and terms, and diet types.
+>>> * Dependencies: Dashboard
+
+**Diet Selection** --- _ID_: Diet Select
+>>> * Function: Displays a list of available diets to choose from.
+>>> * Dependencies: Dashboard
+
+**View Current Diet** --- _ID_: Diet View
+>>> * Function: Shows the user their currently selected diet, a list of meals it includes, and targeted nutritional goals including daily intake totals and values. 
+>>> * Dependencies: Dashboard, Diet Select
+
+**View Nutrition Definitions** --- _ID_: Definitions
+>>> * Function: Provides a small wiki of nutritional definitions and terms the user can refer to for clarification on particular diets and their specifics 
+>>> * Dependencies: Dashboard
+
+**User Logout** --- _ID_: Logout
+>>> * Function: Logs the user out of the web app. 
+>>> * Dependencies: Dashboard
+
 ### 3.2 Functional Requirements  
 * **User Registration**  
 _Description:_ The user shall be able to create a new account on the website by entering a username and password of their choosing. The user shall also complete an assessment during the registration that will get information from them: height, weight, age, sex, activity level. This information shall be used to calculate the user’s BMR.  
