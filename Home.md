@@ -7,7 +7,7 @@ Health Buff is a meal planning website developed with ASP.NET that will help use
 * Macros - Macronutrients: 3 categories of calories - carbohydrates, protein, and fats  
 * Basal Metabolic Rate (BMR) - estimation of a user’s caloric needs  
 * Body Mass Index (BMI) - Used as an indicator of body fat
-* Diet - premade groupings of suggested meals that follow a specific health related goal (weight loss, muscle gain, longevity, etc.)    
+* Diet - premade groupings of suggested meals that follow a specific health related goal (weight loss, muscle gain, life longevity, etc.)    
 
 ## Description
 
@@ -41,6 +41,7 @@ The Database uses SQL to track personal user information, personalized nutrition
 * Diet selection
 * View current diet (diet/meal planning)
 * View Nutrition Definitions
+* Logout
 
 ### 3.2 UI Elements
 
@@ -52,11 +53,11 @@ The Database uses SQL to track personal user information, personalized nutrition
 >> * Function: Allows the user to register an account to use the app. 
 >> * Dependencies: Login
 
-**Dashboard --- _ID_: Dashboard
+**Dashboard** --- _ID_: Dashboard
 >> * Function: An overview of information and navigational links the user can use as a hub for their meal planning.
 >> * Dependencies: Login
 
-**Navigation Bar --- _ID_: Navigation
+**Navigation Bar** --- _ID_: Navigation
 >> * Function: A persistent area of the interface that allows the user to traverse various pages and areas of the app. Also includes the Logout feature.
 >> * Dependencies: Login
 
@@ -88,7 +89,7 @@ The Database uses SQL to track personal user information, personalized nutrition
 >>> * Function: Logs the user out of the web app. 
 >>> * Dependencies: Dashboard
 
-### 3.2 Functional Requirements  
+### 3.3 Functional Requirements  
 * **User Registration**  
 _Description:_ The user shall be able to create a new account on the website by entering a username and password of their choosing. The user shall also complete an assessment during the registration that will get information from them: height, weight, age, sex, activity level. This information shall be used to calculate the user’s BMR.  
 * **Diet Information**  
@@ -102,6 +103,33 @@ _Description:_ The API will be called to return image, recipe name, calories/mac
 * **Member Dashboard**  
 _Description:_ The member dashboard shall only be visible to logged-in users and displays widgets of that user’s data. The user can navigate to other pages from these widgets by clicking on them.
 
+## 3.4 Non-Functional Requirements
+
+**NFR1** --- _ID_: Performance
+* Description: Requesting data from the API or the SQL database shouldn't take more than a few seconds to populate a page with data, such as recipe lists or personally tracked nutrition data.
+
+**NFR2** --- _ID_: Password Recovery
+* Description: A user should be given the ability to retrieve or reset a lost or forgotten password.
+
+**NFR3** --- _ID_: Screen Scaling
+* Description: The app should scale appropriately depending on what device the user is using to access it. This includes mobile browsers such as iPhone's Safari browser, or various Android browsers.
+
+## 3.5 Security Requirements
+
+## 4. Project Timeline
+
+![Timeline](https://imgur.com/wO47Wnd)
+
+## 5. Diagrams
+
+### 5.1 Use Case
+
 ![UML](https://i.imgur.com/tZA6SYU.png)
 
+### 5.2 Wireframes
+
 ![WireFrame](https://i.imgur.com/QnoChEu.png)
+
+![WireFrame](https://imgur.com/GA5dEJo)
+
+![WireFrame](https://imgur.com/xKa4Vc3)
