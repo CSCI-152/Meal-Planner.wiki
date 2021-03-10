@@ -93,7 +93,7 @@ The Database uses SQL to track personal user information, personalized nutrition
 * **User Registration**  
 _Description:_ The user shall be able to create a new account on the website by entering a username and password of their choosing. The user shall also complete an assessment during the registration that will get information from them: height, weight, age, sex, activity level. This information shall be used to calculate the user’s BMR.  
 * **Diet Information**  
-_Description:_ This page shall allow a new user to view information about the diets offered by the site and choose the one they would like by selecting them with a button. Selecting a diet will automatically filter the site’s recipes based on the selected preference. Users shall be able to return to this page at any time to change their diet preference.  
+_Description:_ This page shall allow a new user to view information about the diets offered by the site and choose the one they would like by selecting them with a button. Selecting a diet will automatically filter the site’s recipes based on the selected preference. Users shall be able to return to this page at any time to change their diet preference. The diets offered are: Ketogenic, Vegetarian, Vegan, Pescatarian, Paleo, Whole30.  
 * **Meal Planning Page**  
 _Description:_ User selected recipes will be available here. Recipes added will be sorted into different days and displayed as a calendar view. Calorie/macro averages for each day shall be calculated. Recipes for each day are visible by name/image but must be clicked on to view the full recipe. A shopping list of ingredients for the entire week of recipes shall be generated (maybe?), API call.  
 * **Recipe Search Page**  
