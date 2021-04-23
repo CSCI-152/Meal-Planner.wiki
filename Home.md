@@ -133,3 +133,9 @@ _Description:_ The member dashboard shall only be visible to logged-in users and
 ![WireFrame2](https://i.imgur.com/GA5dEJo.png)
 
 ![WireFrame3](https://i.imgur.com/xKa4Vc3.png)
+
+## 6 HIPs-CURES
+
+### What real-world problem is our website solving?
+* Meal Planner lets people find out healthy meals and add to their day plans by looking up from our wide range of recipes. According to the World Health Organisation (2016), there are around 2 billion adults overweight, of those 650 million are considered to be affected by obesity (BMI ≥30 kg/m²). That equates to 39% (39% of men and 40% of women) of adults aged 18 or over who were overweight, with 13% obese.
+* This is a problem that can be solved by eating healthy and balanced meals. Meal Planner Allows everyone to make an account and look up healthy recipes to improve the diet quality of every individual. The various diet options provided in the meal planning section provide enough information on every kind of diet available so the user can know what they need and which diet will be most suitable for them. Also, if the user is allergic to any ingredient, they can use our advance search function to filter out meals without that ingredient. All in all, registering to our website and eating healthy meals can save the user from obesity and increase their life span. 
