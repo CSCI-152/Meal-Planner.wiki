@@ -95,7 +95,7 @@ The Database uses SQL to track personal user information, personalized nutrition
 > * Description: The user will create a new account on the website by entering their email, a password (6<= number of password characters <= 100), height in centimeters, weight in kilograms, birthdate, sex. This updates their data in the UserModel. Users shall log in with email and password. After completion the website shall redirect the user to the Diet Information page.  
 > * Dependencies: None  
  
-**Login** -- _ID_: FR2
+**Login** --- _ID_: FR2
 > * Description: Users shall log in with email and password that was set during registration.  
 > * Dependencies: FR1
 
