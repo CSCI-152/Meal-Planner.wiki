@@ -33,7 +33,9 @@ The Database uses SQL to track personal user information, personalized nutrition
 ### 3.1 UI Requirements Overview
 * Registration
 * Login
+* Remember Me
 * User preferences
+* Graphs
 * Dashboard
 * Navigation Bar (visible across all pages of the website)
 * Personal nutrition tracker
@@ -67,7 +69,7 @@ The Database uses SQL to track personal user information, personalized nutrition
 
 **Nutrition Tracker** --- _ID_: Tracker
 >>> * Function: Lets the user see their accumulated totals of various nutrition elements, such as fat, carbs, etc. Also displays this information in different methods such as graphs, pie charts, percentage of daily goals, etc.
->>> * Dependencies: Dashboard
+>>> * Dependencies: Dashboard, Graphs
 
 **Search Bar** --- _ID_: Search
 >>> * Function: A search bar the user can type terms into to look up recipes, definitions and terms, and diet types.
