@@ -124,10 +124,12 @@ The Database uses SQL to track personal user information, personalized nutrition
 >> * Description: Users must be logged in to view this page. User selected recipes will be available here. Recipes added will be sorted into different days and displayed as a calendar view. Calorie/macro averages for each day shall be calculated. Recipes for each day are visible by name/image but must be clicked on to view the full recipe. A shopping list of ingredients for the entire week of recipes shall be generated (maybe?), API call.  
  
 * **Graphs**  
-> * Description: The member dashboard shall only be visible to logged-in users and displays widgets of that user’s data. The user can navigate to other pages from these widgets by clicking on them.
+> * Description: Display nutritional information in different methods such as graphs, pie charts, percentage of daily goals, etc.
+> * Dependencies: ?
 
 * **Member Dashboard**  
 > * Description: The member dashboard shall only be visible to logged-in users and displays widgets of that user’s data. The user can navigate to other pages from these widgets by clicking on them.
+> * Dependencies: Graphs
 
 ### 3.5 Non-Functional Requirements
 
