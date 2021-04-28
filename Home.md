@@ -90,18 +90,27 @@ The Database uses SQL to track personal user information, personalized nutrition
 >>> * Dependencies: Dashboard
 
 ### 3.3 Functional Requirements  
-* **User Registration**  
-_Description:_ The user shall be able to create a new account on the website by entering a username and password of their choosing. The user shall also complete an assessment during the registration that will get information from them: height, weight, age, sex, activity level. This information shall be used to calculate the user’s BMR.  
-* **Diet Information**  
-_Description:_ This page shall allow a new user to view information about the diets offered by the site and choose the one they would like by selecting them with a button. Selecting a diet will automatically filter the site’s recipes based on the selected preference. Users shall be able to return to this page at any time to change their diet preference. The diets offered are: Ketogenic, Vegetarian, Vegan, Pescatarian, Paleo, Whole30.  
+
+**User Registration** --- _ID_: FR1  
+> * Description: The user will create a new account on the website by entering their email, a password (6<= number of password characters <= 100), height in centimeters, weight in kilograms, birthdate, sex. This updates their data in the UserModel. Users shall log in with email and password. After completion the website shall redirect the user to the Diet Information page.  
+> * Dependencies: None  
+ 
+**Login** -- _ID_: FR2
+> * Description: Users shall log in with email and password that was set during registration.  
+> * Dependencies: FR1
+
+**Diet Information** --- _ID_: FR3
+>> * Description: Users must be logged in to view this page. This page allows a new user to view nutritional information about the diets offered by the site. They may choose from the site's list the diet they want by selecting the diet with the "Select Diet" button. Selecting a diet automatically filters recipes in "Search Recipes" based on that diet's constraints. These constraints vary based on each diet and are explained in the Diet Information page. Selecting a diet will set the user's "Diet Preference" on their profile page if it is currently blank, or update it if it is not blank. Users can return to this page at any time to change their diet preference. The diets offered are: Ketogenic, Vegetarian, Lacto Vegetarian, Ovo Vegetarian, Vegan, Pescatarian, Paleo, Primal, Whole30. A user is not required to select a diet to use the rest of the site's functionality.  
+>> * Dependencies: FR2
+
+* **Recipe Search** --- _ID_: FR4  
+>> * Description: Users must be logged in to view this page. 
+
 * **Meal Planning Page**  
-_Description:_ User selected recipes will be available here. Recipes added will be sorted into different days and displayed as a calendar view. Calorie/macro averages for each day shall be calculated. Recipes for each day are visible by name/image but must be clicked on to view the full recipe. A shopping list of ingredients for the entire week of recipes shall be generated (maybe?), API call.  
-* **Recipe Search Page**  
-_Description:_ The search page calls the API and returns recipe image, name, and calories. Users shall be able to search recipes by entering keywords and filter results by selecting or deselecting predefined filter options. Users shall add recipes to their meal plan with a quick add button that does not require them to visit the recipe's main page. Recipes shown in search shall conform to the user selected diet plan.   
-* **Individual Recipe Page**  
-_Description:_ The API will be called to return image, recipe name, calories/macros/nutrients, ingredients list, and recipe directions. Users can add the recipe to their meal plan.  
+>> * Description: Users must be logged in to view this page. User selected recipes will be available here. Recipes added will be sorted into different days and displayed as a calendar view. Calorie/macro averages for each day shall be calculated. Recipes for each day are visible by name/image but must be clicked on to view the full recipe. A shopping list of ingredients for the entire week of recipes shall be generated (maybe?), API call.  
+ 
 * **Member Dashboard**  
-_Description:_ The member dashboard shall only be visible to logged-in users and displays widgets of that user’s data. The user can navigate to other pages from these widgets by clicking on them.
+> * Description: The member dashboard shall only be visible to logged-in users and displays widgets of that user’s data. The user can navigate to other pages from these widgets by clicking on them.
 
 ### 3.4 Non-Functional Requirements
 
@@ -137,5 +146,5 @@ _Description:_ The member dashboard shall only be visible to logged-in users and
 ## 6 HIPs-CURES
 
 ### What real-world problem is our website solving?
-* Meal Planner lets people find out healthy meals and add to their day plans by looking up from our wide range of recipes. According to the World Health Organisation (2016), there are around 2 billion adults overweight, of those 650 million are considered to be affected by obesity (BMI ≥30 kg/m²). That equates to 39% (39% of men and 40% of women) of adults aged 18 or over who were overweight, with 13% obese.
+* Meal Planner lets people find out healthy meals and add to their day plans by looking up from our wide range of recipes. According to the World Health Organization (2016), there are around 2 billion adults overweight, of those 650 million are considered to be affected by obesity (BMI ≥30 kg/m²). That equates to 39% (39% of men and 40% of women) of adults aged 18 or over who were overweight, with 13% obese.
 * This is a problem that can be solved by eating healthy and balanced meals. Meal Planner Allows everyone to make an account and look up healthy recipes to improve the diet quality of every individual. The various diet options provided in the meal planning section provide enough information on every kind of diet available so the user can know what they need and which diet will be most suitable for them. Also, if the user is allergic to any ingredient, they can use our advance search function to filter out meals without that ingredient. All in all, registering to our website and eating healthy meals can save the user from obesity and increase their life span. 
