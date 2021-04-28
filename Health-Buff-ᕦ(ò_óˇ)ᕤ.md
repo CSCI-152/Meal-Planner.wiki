@@ -109,6 +109,10 @@ The Database uses SQL to track personal user information, personalized nutrition
 > * Description: Users shall log in with email and password that was set during registration.  
 > * Dependencies: FR1
 
+**Remember Me** --- _ID_: FR2.1
+> * Description: Users shall be able to auto login when remember me is checked.  
+> * Dependencies: FR2
+
 **Diet Information** --- _ID_: FR3
 >> * Description: Users must be logged in to view this page. This page allows a new user to view nutritional information about the diets offered by the site. They may choose from the site's list the diet they want by selecting the diet with the "Select Diet" button. Selecting a diet automatically filters recipes in "Search Recipes" based on that diet's constraints. These constraints vary based on each diet and are explained in the Diet Information page. Selecting a diet will set the user's "Diet Preference" on their profile page if it is currently blank, or update it if it is not blank. Users can return to this page at any time to change their diet preference. The diets offered are: Ketogenic, Vegetarian, Lacto Vegetarian, Ovo Vegetarian, Vegan, Pescatarian, Paleo, Primal, Whole30. A user is not required to select a diet to use the rest of the site's functionality.  
 >> * Dependencies: FR2, API
@@ -119,6 +123,9 @@ The Database uses SQL to track personal user information, personalized nutrition
 * **Meal Planning**  
 >> * Description: Users must be logged in to view this page. User selected recipes will be available here. Recipes added will be sorted into different days and displayed as a calendar view. Calorie/macro averages for each day shall be calculated. Recipes for each day are visible by name/image but must be clicked on to view the full recipe. A shopping list of ingredients for the entire week of recipes shall be generated (maybe?), API call.  
  
+* **Graphs**  
+> * Description: The member dashboard shall only be visible to logged-in users and displays widgets of that user’s data. The user can navigate to other pages from these widgets by clicking on them.
+
 * **Member Dashboard**  
 > * Description: The member dashboard shall only be visible to logged-in users and displays widgets of that user’s data. The user can navigate to other pages from these widgets by clicking on them.
 
