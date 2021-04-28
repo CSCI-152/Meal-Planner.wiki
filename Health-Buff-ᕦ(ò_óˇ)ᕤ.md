@@ -57,7 +57,7 @@ The Database uses SQL to track personal user information, personalized nutrition
 
 **Dashboard** --- _ID_: Dashboard
 >> * Function: An overview of information and navigational links the user can use as a hub for their meal planning.
->> * Dependencies: Login
+>> * Dependencies: Login, Graphs
 
 **Navigation Bar** --- _ID_: Navigation
 >> * Function: A persistent area of the interface that allows the user to traverse various pages and areas of the app. Also includes the Logout feature.
