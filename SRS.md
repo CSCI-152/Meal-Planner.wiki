@@ -1,1 +1,1 @@
-__INIT__
+<html>Hello</html>
