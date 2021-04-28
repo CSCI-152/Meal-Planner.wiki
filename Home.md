@@ -89,7 +89,15 @@ The Database uses SQL to track personal user information, personalized nutrition
 >>> * Function: Logs the user out of the web app. 
 >>> * Dependencies: Dashboard
 
-### 3.3 Functional Requirements  
+### 3.3 Functional Requirements Overview  
+* User Registration  
+* Login  
+* Diet Information  
+* Recipe Search  
+* Meal Planner  
+* Member Dashboard  
+
+### 3.4 Functional Requirements  
 
 **User Registration** --- _ID_: FR1  
 > * Description: The user will create a new account on the website by entering their email, a password (6<= number of password characters <= 100), height in centimeters, weight in kilograms, birthdate, sex. This updates their data in the UserModel. Users shall log in with email and password. After completion the website shall redirect the user to the Diet Information page.  
@@ -112,7 +120,7 @@ The Database uses SQL to track personal user information, personalized nutrition
 * **Member Dashboard**  
 > * Description: The member dashboard shall only be visible to logged-in users and displays widgets of that user’s data. The user can navigate to other pages from these widgets by clicking on them.
 
-### 3.4 Non-Functional Requirements
+### 3.5 Non-Functional Requirements
 
 **NFR1** --- _ID_: Performance
 * Description: Requesting data from the API or the SQL database shouldn't take more than a few seconds to populate a page with data, such as recipe lists or personally tracked nutrition data.
@@ -123,7 +131,7 @@ The Database uses SQL to track personal user information, personalized nutrition
 **NFR3** --- _ID_: Screen Scaling
 * Description: The app should scale appropriately depending on what device the user is using to access it. This includes mobile browsers such as iPhone's Safari browser, or various Android browsers.
 
-### 3.5 Security Requirements
+### 3.6 Security Requirements
 
 ## 4 Project Timeline
 
