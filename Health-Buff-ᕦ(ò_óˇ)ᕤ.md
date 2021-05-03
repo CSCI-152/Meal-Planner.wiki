@@ -123,13 +123,12 @@ The Database uses SQL to track personal user information, personalized nutrition
 * **Meal Planning**  
 >> * Description: Users must be logged in to view this page. User selected recipes will be available here. Recipes added will be sorted into different days and displayed as a calendar view. Calorie/macro averages for each day shall be calculated. Recipes for each day are visible by name/image but must be clicked on to view the full recipe. A shopping list of ingredients for the entire week of recipes shall be generated (maybe?), API call.  
  
-* **Graphs**  
-> * Description: Display nutritional information in different methods such as graphs, pie charts, percentage of daily goals, etc.
+* **Macro Graph**  
+> * Description: Users must be logged in to view this page. The Macro Graph display's the user's total macros in grams for the current day separated by macro type: Protein, Carbohydrates, Fats. The data source for the macros is the user's meal plan. If the user does not have any data in their meal plan for the current day, the macro graph shall be hidden from view.
 > * Dependencies: ?
 
 * **Member Dashboard**  
-> * Description: The member dashboard shall only be visible to logged-in users and displays widgets of that user’s data. The user can navigate to other pages from these widgets by clicking on them.
-> * Dependencies: Graphs
+> * Description: User must be logged in to view this page. The  
 
 ### 3.5 Non-Functional Requirements
 
