@@ -119,16 +119,19 @@ The Database uses SQL to track personal user information, personalized nutrition
 
 * **Recipe Search** --- _ID_: FR4  
 >> * Description: Users must be logged in to view this page. If the user selected a diet on the "Diet Information" page, this restriction shall automatically be applied to the search. Else, this shall be left blank. User's shall have the option to filter their search request further by selecting intolerances from a dropdown menu. They may select up to 7 intolerances at once to filter search results by. Users can restrict the search results more by specifying a minimum and maximum number of calories, fats, proteins, and carbs a returned recipe can have. All restrictions imposed on the search (diet restriction, intolerances) can be removed by selecting the "Ignore Personal Preferences." Search results shall display recipe name and image.
+>> * Dependencies: API  
 
-* **Meal Planning**  
->> * Description: Users must be logged in to view this page. User selected recipes will be available here. Recipes added will be sorted into different days and displayed as a calendar view. Calorie/macro averages for each day shall be calculated. Recipes for each day are visible by name/image but must be clicked on to view the full recipe. A shopping list of ingredients for the entire week of recipes shall be generated (maybe?), API call.  
+* **Meal Planning** --- _ID_: FR5
+>> * Description: Users must be logged in to view this page. User selected recipes will be available here. Recipes added will be sorted into different days and displayed as a calendar view. Calorie/macro averages for each day shall be calculated. Recipes for each day are visible by name/image but must be clicked on to view the full recipe.  
+>> * Dependencies: API
  
-* **Macro Graph**  
-> * Description: Users must be logged in to view this page. The Macro Graph display's the user's total macros in grams for the current day separated by macro type: Protein, Carbohydrates, Fats. The data source for the macros is the user's meal plan. If the user does not have any data in their meal plan for the current day, the macro graph shall be hidden from view.
-> * Dependencies: ?
+* **Macro Graph** --- _ID_: FR6  
+> * Description: Users must be logged in to view this page. The Macro Graph display's the user's total macros in grams for the current day separated by macro type: Protein, Carbohydrates, Fats. The data source for the macros is the user's meal plan. If the user does not have any data in their meal plan for the current day, the macro graph shall be hidden from view.  
+> * Dependencies: FR5
 
-* **Member Dashboard**  
-> * Description: User must be logged in to view this page. The  
+* **Member Dashboard** --- _ID_: FR7  
+> * Description: User must be logged in to view this page. The Dashboard shall display the user's recipes from their meal planner (FR5) for the current day. If there are no meals the planner shall be blank. The Macro Graph shall also be displayed here when there is data available in the meal planner.
+> * Dependencies: FR5, FR6
 
 ### 3.5 Non-Functional Requirements
 
