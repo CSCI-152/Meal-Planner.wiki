@@ -140,9 +140,6 @@ The Database uses SQL to track personal user information, personalized nutrition
 **NFR1** --- _ID_: Performance
 * Description: Requesting data from the API or the SQL database shouldn't take more than a few seconds to populate a page with data, such as recipe lists or personally tracked nutrition data.
 
-**NFR2** --- _ID_: Password Recovery
-* Description: A user should be given the ability to retrieve or reset a lost or forgotten password.
-
 **NFR3** --- _ID_: Screen Scaling
 * Description: The app should scale appropriately depending on what device the user is using to access it. This includes mobile browsers such as iPhone's Safari browser, or various Android browsers.
 
