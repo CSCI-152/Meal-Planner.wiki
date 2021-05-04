@@ -94,9 +94,11 @@ The Database uses SQL to track personal user information, personalized nutrition
 ### 3.3 Functional Requirements Overview  
 * User Registration  
 * Login  
+* Remember Me  
 * Diet Information  
 * Recipe Search  
 * Meal Planner  
+* Macro Graph  
 * Member Dashboard  
 
 ### 3.4 Functional Requirements  
@@ -121,7 +123,7 @@ The Database uses SQL to track personal user information, personalized nutrition
 >> * Description: Users must be logged in to view this page. If the user selected a diet on the "Diet Information" page, this restriction shall automatically be applied to the search. Else, this shall be left blank. User's shall have the option to filter their search request further by selecting intolerances from a dropdown menu. They may select up to 7 intolerances at once to filter search results by. Users can restrict the search results more by specifying a minimum and maximum number of calories, fats, proteins, and carbs a returned recipe can have. All restrictions imposed on the search (diet restriction, intolerances) can be removed by selecting the "Ignore Personal Preferences." Search results shall display recipe name and image.
 >> * Dependencies: API  
 
-* **Meal Planning** --- _ID_: FR5
+* **Meal Planner** --- _ID_: FR5
 >> * Description: Users must be logged in to view this page. User selected recipes will be available here. Recipes added will be sorted into different days and displayed as a calendar view. Calorie/macro averages for each day shall be calculated. Recipes for each day are visible by name/image but must be clicked on to view the full recipe.  
 >> * Dependencies: API
  
