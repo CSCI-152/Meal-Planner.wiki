@@ -168,6 +168,8 @@ The Database uses SQL to track personal user information, personalized nutrition
 
 ![Recipe Search - Single Recipe Page](https://user-images.githubusercontent.com/70241021/116947548-f2188400-ac31-11eb-80fb-3dd6deba4805.png)  
 
+![image](https://user-images.githubusercontent.com/70241021/116950434-d6b17700-ac39-11eb-8886-f50339b0c662.png)  
+
 ## 6 HIPs-CURES
 
 ### What real-world problem is our website solving?
