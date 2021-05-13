@@ -140,7 +140,7 @@ The Database uses SQL to track personal user information, personalized nutrition
 **NFR1** --- _ID_: Performance
 * Description: Requesting data from the API will time out after 60 seconds. This data is needed to populate a page with data, such as recipe lists or personally tracked nutrition data.
 
-**NFR3** --- _ID_: Screen Scaling
+**NFR2** --- _ID_: Screen Scaling
 * Description: The app should scale depending on what device the user is using to access the site. The scaling should change for desktop browsers or clients using mobile browsers.
 
 ### 3.6 Security Requirements
